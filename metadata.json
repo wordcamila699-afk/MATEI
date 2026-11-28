@@ -1,0 +1,6 @@
+{
+  "name": "ROMATA Flight Simulator",
+  "description": "Simulator de aviație 3D realist cu avioane de pasageri, cargo și ușoare, cockpituri interactive, aeroporturi din România, misiuni și vreme dinamică.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
